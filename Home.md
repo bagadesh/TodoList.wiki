@@ -1,5 +1,7 @@
 Welcome to the TodoList wiki!
-![](file:///Users/bagadesh-8208/Downloads/daily_ui_42____todo_list.png)
+
+https://dribbble.com/shots/5964704/attachments/5964704-Daily-UI-42-To-do-App?mode=media
+
 Tried recreating the UI using the new jetpack compose.
 
 
